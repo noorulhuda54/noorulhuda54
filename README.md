@@ -1,6 +1,6 @@
 # Hi, I'm Noor-ul-Huda
 
-### 💻 Computer Science Student | Aspiring Software Engineer
+###Computer Science Student | Aspiring Software Engineer
 
 I'm passionate about building software that solves real-world problems. I enjoy learning new technologies, contributing to meaningful projects, and collaborating with developers to improve my skills.
 
