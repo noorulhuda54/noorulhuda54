@@ -1,4 +1,4 @@
-# Hi, I'm Noor-ul-Huda 👋
+# Hi, I'm Noor-ul-Huda
 
 ### 💻 Computer Science Student | Aspiring Software Engineer
 
@@ -6,17 +6,17 @@ I'm passionate about building software that solves real-world problems. I enjoy 
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🎓 BS Computer Science Student
-- 💡 Interested in Software Development, Artificial Intelligence & Full-Stack Development
-- 🌱 Currently learning Machine Learning and modern software development
-- 🤝 Open to collaboration on real-world and open-source projects
-- 📚 Always learning something new
+- BS Computer Science Student
+- Interested in Software Development, Artificial Intelligence & Full-Stack Development
+- Currently learning Machine Learning and modern software development
+- Open to collaboration on real-world and open-source projects
+- Always learning something new
 
 ---
 
-## 🛠️ Technologies I'm Learning
+## Technologies I'm Learning
 
 - Java
 - C++
@@ -27,7 +27,7 @@ I'm passionate about building software that solves real-world problems. I enjoy 
 ---
 
 
-## 🎯 Goals
+## Goals
 
 - Build impactful software
 - Contribute to open-source projects
